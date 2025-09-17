@@ -1,0 +1,27 @@
+### Create a new student
+### Create a new student
+POST http://localhost:8080/api/v1/student
+Content-Type: application/json
+
+{
+    "name": "emad",
+    "email": "emad5576@gmail.com",
+    "dob": "1999-10-10",
+    "password":1233
+}
+
+###
+
+### Get all students
+GET http://localhost:8080/api/v1/student
+
+###
+
+### Delete a student
+DELETE  http://localhost:8080/api/v1/student/1
+
+###
+
+### Update a student
+PUT  http://localhost:8080/api/v1/student/1?name=maria&email=maria@gmail.com
+Content-Type: application/json
